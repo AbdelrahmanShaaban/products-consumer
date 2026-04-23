@@ -1,0 +1,8 @@
+/home/abdelrahman.shabaan/products-consumer/src/main/java/com/example/productsconsumer/ProductsConsumerApplication.java
+/home/abdelrahman.shabaan/products-consumer/src/main/java/com/example/productsconsumer/client/DummyJsonClient.java
+/home/abdelrahman.shabaan/products-consumer/src/main/java/com/example/productsconsumer/config/OpenApiConfig.java
+/home/abdelrahman.shabaan/products-consumer/src/main/java/com/example/productsconsumer/controller/ProductController.java
+/home/abdelrahman.shabaan/products-consumer/src/main/java/com/example/productsconsumer/model/Product.java
+/home/abdelrahman.shabaan/products-consumer/src/main/java/com/example/productsconsumer/model/ProductResponse.java
+/home/abdelrahman.shabaan/products-consumer/src/main/java/com/example/productsconsumer/service/ProductService.java
+/home/abdelrahman.shabaan/products-consumer/src/main/java/com/example/productsconsumer/swagger/ProductResponseExamples.java
