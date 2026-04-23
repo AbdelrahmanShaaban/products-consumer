@@ -1,4 +1,4 @@
-package com.example.productsconsumer.model;
+package com.example.productsconsumer.dto;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import lombok.AllArgsConstructor;

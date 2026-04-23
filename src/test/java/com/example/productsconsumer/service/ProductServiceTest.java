@@ -1,8 +1,8 @@
 package com.example.productsconsumer.service;
 
 import com.example.productsconsumer.client.DummyJsonClient;
-import com.example.productsconsumer.model.Product;
-import com.example.productsconsumer.model.ProductResponse;
+import com.example.productsconsumer.dto.Product;
+import com.example.productsconsumer.dto.ProductResponse;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;

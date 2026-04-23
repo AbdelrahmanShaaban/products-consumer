@@ -1,7 +1,7 @@
 package com.example.productsconsumer.controller;
 
-import com.example.productsconsumer.model.Product;
-import com.example.productsconsumer.model.ProductResponse;
+import com.example.productsconsumer.dto.Product;
+import com.example.productsconsumer.dto.ProductResponse;
 import com.example.productsconsumer.service.ProductService;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -12,8 +12,6 @@ import org.springframework.test.web.servlet.MockMvc;
 import java.util.List;
 
 import static org.mockito.ArgumentMatchers.any;
-import static org.mockito.ArgumentMatchers.anyLong;
-import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
@@ -99,7 +97,7 @@ class ProductControllerTest {
 
         when(productService.getByCategory("smartphones")).thenReturn(List.of(product));
 
-        mockMvc.perform(get("/api/products/category/smartphones"))
+        mockMvc.perform(get("/api/v1/products/category/smartphones"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$[0].category").value("smartphones"));
     }

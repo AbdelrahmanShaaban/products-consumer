@@ -1,7 +1,7 @@
 package com.example.productsconsumer.client;
 
-import com.example.productsconsumer.model.Product;
-import com.example.productsconsumer.model.ProductResponse;
+import com.example.productsconsumer.dto.Product;
+import com.example.productsconsumer.dto.ProductResponse;
 import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
