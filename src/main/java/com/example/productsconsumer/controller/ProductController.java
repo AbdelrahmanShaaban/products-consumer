@@ -1,6 +1,7 @@
 package com.example.productsconsumer.controller;
 
 import com.example.productsconsumer.common.dto.ApiSuccess;
+import com.example.productsconsumer.constant.ProductControllerConstant;
 import com.example.productsconsumer.dto.Product;
 import com.example.productsconsumer.dto.ProductResponse;
 import com.example.productsconsumer.service.ProductService;
@@ -23,7 +24,7 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/products")
+@RequestMapping(ProductControllerConstant.ROOT)
 @RequiredArgsConstructor
 @Tag(
         name = "Products",
